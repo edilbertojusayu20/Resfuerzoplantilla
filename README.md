@@ -1,6 +1,6 @@
 # Resfuerzoplantilla
 
-Landing page de práctica creada con HTML semántico y CSS propio. El sitio es una página estática y adaptable a móviles, sin JavaScript.
+Landing page de práctica creada con HTML semántico y CSS propio. El sitio es una página estática, mobile-first y adaptable, sin JavaScript.
 
 ## Vista local
 
@@ -15,11 +15,12 @@ Abre `index.html` directamente en un navegador. `styles.css` debe permanecer en 
 
 - HTML5 semántico
 - CSS vanilla, Grid y Flexbox
+- Carrusel de testimonios sin JavaScript: desplazamiento horizontal, CSS Scroll Snap y enlaces indicadores
 - Fuente Manrope y DM Mono desde Google Fonts (requiere conexión para cargarlas)
 
 ## Accesibilidad y responsive
 
-La página incluye etiquetas de navegación descriptivas, etiquetas asociadas al campo de correo, enlaces a secciones, foco visible para teclado, preguntas con `details` y `summary`, y ajustes para reducir movimiento. El diseño adapta su distribución a pantallas pequeñas y grandes.
+La página incluye etiquetas de navegación descriptivas, etiquetas asociadas al campo de correo, enlaces a secciones, foco visible para teclado, preguntas con `details` y `summary`, y ajustes para reducir movimiento. Los estilos parten de una columna para móvil y agregan columnas con CSS Grid en pantallas amplias. El carrusel permite deslizar horizontalmente en pantallas táctiles, usar la rueda o barra de desplazamiento y saltar entre tarjetas con sus enlaces indicadores.
 
 ## Formulario
 
